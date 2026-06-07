@@ -1,43 +1,108 @@
-<h1 align="center">Hello 👋, I'm Sergio Bañuls</h1>
-<h3 align="center">Senior Frontend Architect | Clean Code & Decentralized Tech | Spain 🇪🇸</h3>
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,100:61DAFB&height=200&section=header&text=Sergio%20Ba%C3%B1uls&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Senior%20Frontend%20Architect%20%E2%80%A2%20Clean%20Code%20%E2%80%A2%20Web3&descAlignY=58&descSize=18" alt="Sergio Bañuls banner" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/serbanuls/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sergiobmcorreo@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Spain%20%F0%9F%87%AA%F0%9F%87%B8-success?style=flat-square" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=SergioBanuls&style=flat-square&color=3178C6&label=Profile+Views" alt="Profile views" />
+</p>
 
 ---
 
-### 🚀 About Me
+### 👨‍💻 About Me
 
-I am a Software Engineer with **5+ years of experience** specializing in high-impact Frontend Architecture. My passion lies in solving complex problems through **Clean Code principles**, scalable system design, and the adoption of cutting-edge technologies.
+```ts
+const sergio = {
+  role: "Senior Frontend Architect",
+  experience: "5+ years building high-impact web platforms",
+  focus: ["Clean Architecture", "Scalable Systems", "Web3 / dApps", "AI Integration"],
+  philosophy: "Code is read far more often than it is written — so write it for humans.",
+  currentlyExploring: ["Decentralized Tech", "AI-driven UX", "Design Systems at scale"],
+};
+```
 
-My senior expertise is focused on:
-* Designing and implementing **decentralized applications (dApps)** and **Blockchain integration**.
-* Deep knowledge of **Clean Architecture** and **Domain-Driven Design (DDD)** patterns.
-* Integrating **AI/ML capabilities** into web interfaces and optimizing new technologies.
-* Ensuring system **scalability, security, and long-term maintainability**.
+I'm a Software Engineer specializing in **high-impact Frontend Architecture**. I solve complex
+problems through **Clean Code principles**, scalable system design, and the pragmatic adoption of
+cutting-edge technology. My senior work centers on:
 
-### 🛠️ Core Expertise & Advanced Stack
+- 🏗️ Designing **decentralized applications (dApps)** with robust **Blockchain integration**.
+- 📐 Applying **Clean Architecture** and **Domain-Driven Design (DDD)** to keep systems maintainable.
+- 🤖 Embedding **AI/ML capabilities** into web interfaces to elevate the user experience.
+- 🔐 Engineering for **scalability, security, and long-term maintainability** from day one.
 
-| Category | Key Technologies |
+---
+
+### 🛠️ Tech Stack
+
+#### Frontend Core
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+#### Architecture & Quality
+<p>
+  <img src="https://img.shields.io/badge/Clean%20Architecture-0D1117?style=for-the-badge&logo=cleardb&logoColor=white" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/DDD-2C3E50?style=for-the-badge&logo=buffer&logoColor=white" alt="DDD" />
+  <img src="https://img.shields.io/badge/Monorepos-BA2BD2?style=for-the-badge&logo=turborepo&logoColor=white" alt="Monorepos" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" />
+</p>
+
+#### Web3 & Emerging Tech
+<p>
+  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum" />
+  <img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white" alt="Web3.js" />
+  <img src="https://img.shields.io/badge/AI%2FML-FF6C37?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI/ML" />
+</p>
+
+#### DevOps & Tooling
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
+</p>
+
+---
+
+### 🧭 What I Bring to a Team
+
+| | |
 | :--- | :--- |
-| **Frontend Core** | `React` • `TypeScript` • `Next.js` • `Redux/Zustand` • `Tailwind CSS` |
-| **Architecture** | `Clean Code` • `Design Patterns` • `Monorepos` • `Testing (Unit, E2E)` |
-| **Web3 & Tech** | `Solidity / EVM` • `Blockchain` • `Decentralization` • `AI/ML Integration` |
-| **DevOps & Tools** | `Git / GitHub Actions` • `Docker` • `Vite` • `GraphQL / REST` |
+| **Architecture-first mindset** | I design systems that stay clean and scalable as they grow, not just code that ships. |
+| **Pragmatic Web3** | Real dApp & blockchain integration experience — beyond the hype, focused on UX. |
+| **Quality by default** | Strong testing culture (unit + E2E), reviews, and CI/CD pipelines. |
+| **Mentorship** | I raise the bar around me through clean patterns and knowledge sharing. |
 
-<p align="center">
-    <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Badge">
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript Badge">
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js Badge">
-    <img src="https://img.shields.io/badge/Clean%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Clean Code Badge">
-    <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity Badge">
-    <img src="https://img.shields.io/badge/AI%2FML-FF6C37?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI/ML Badge">
+---
+
+### 🤝 Let's Connect
+
+I'm always open to discussing frontend architecture, Web3, or a great engineering challenge.
+
+<p>
+  <a href="https://www.linkedin.com/in/serbanuls/">
+    <img src="https://img.shields.io/badge/LinkedIn-serbanuls-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sergiobmcorreo@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-### 📊 Language Usage
-
 <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergioBanuls&layout=compact&theme=vue&hide_border=true&langs_count=6" alt="SergioBanuls Top Languages" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:3178C6&height=120&section=footer" alt="footer" />
 </p>
-
-### 🌐 Connect With Me
-
-* **LinkedIn:** [https://www.linkedin.com/in/serbanuls/](https://www.linkedin.com/in/serbanuls/)
-* **Email:** [sergiobmcorreo@gmail.com](mailto:sergiobmcorreo@gmail.com)
