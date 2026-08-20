@@ -18,15 +18,52 @@
 
 <h3 align="center">— About Me —</h3>
 
-```ts
-const sergio = {
+<table>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <pre aria-label="ASCII portrait of Sergio">
+             ::: :::
+          -+#%%%#%%%#*+:
+       :*%%@@%%%@@@@@@@#+:
+      +@@@@%####%%%##%@@@%-
+     *@%##*=::::--:--=*#%@@=
+    +@%#=-::......:::-==*%@%
+    #@%*=-:.   .....::-==*%@+
+    *@#+-----=-. .:+*++++=*@+
+    -@*-=+**##*-.:***###*+*@:
+     +#--=+==---:-+=-=====+#:
+    .=+--......:..==:...:==*=
+     :---:....:=--++:..:-==+
+      -=-:..:=++++***+-:-=*-
+       +=::.=*+=---+**+-=+#:
+        ++---:.:=++=--=+*#-
+         +*++=--==**+*#*#-
+         -==+*#####%%##*+:
+         ------=++++++==+-
+         .=-:::::::---==+-
+          .--:::::----==+. :</pre>
+    </td>
+    <td width="64%" valign="middle">
+      <pre><code>const sergio = {
   role: "Senior Frontend Architect",
   experience: "5+ years building high-impact web platforms",
-  focus: ["Clean Architecture", "Scalable Systems", "Web3 / dApps", "AI Integration"],
-  philosophy: "Code is read far more often than it is written — so write it for humans.",
-  currentlyExploring: ["Decentralized Tech", "AI-driven UX", "Design Systems at scale"],
-};
-```
+  focus: [
+    "Clean Architecture",
+    "Scalable Systems",
+    "Web3 / dApps",
+    "AI Integration",
+  ],
+  philosophy:
+    "Code is read far more often than it is written — so write it for humans.",
+  currentlyExploring: [
+    "Decentralized Tech",
+    "AI-driven UX",
+    "Design Systems at scale",
+  ],
+};</code></pre>
+    </td>
+  </tr>
+</table>
 
 I'm a Software Engineer specializing in **high-impact Frontend Architecture**. I solve complex
 problems through **Clean Code principles**, scalable system design, and the pragmatic adoption of
@@ -109,3 +146,4 @@ cutting-edge technology. My senior work centers on:
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:3178C6&height=120&section=footer" alt="footer" />
 </p>
+![](![]())
